@@ -1,0 +1,14 @@
+# Runtime data
+logs/
+.runtime/
+*.log
+
+# Dependencies and local tooling
+node_modules/
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
